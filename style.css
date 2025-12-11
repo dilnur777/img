@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #f1f1f1;
+}
+
+/* NAVBAR */
+header {
+    width: 100%;
+    background: white;
+    padding: 15px 40px;
+    gap: 80%;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+}
+
+/* BANNER */
+img{
+    width: 100%;
+    height: 100%;
+    margin-bottom: 10%;
+}
+.banner {
+    width: 100%;
+    height: 320px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 38px;
+    margin-bottom: 30px;
+    margin-top: -60%;
+    
+   
+    
+}
+
+.banner p {
+    font-size: 18px;
+   margin-top: -60%;
+}
+
+/* SERVICES */
+.services {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.services h2 {
+    margin-bottom: 25px;
+}
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    width: 260px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin: 15px 0 8px;
+}
+
+
+
+
+/* IMAGE */
+.img {
+    text-align: center;
+    padding: 40px;
+}
+
+.gallery {
+    height: 20px;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    height: 400px;
+}
